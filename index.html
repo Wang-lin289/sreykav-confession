@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff8fab">
+  <title>A little message for Sreykav ❤️</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 28px 14px;
+      font-family: Arial, sans-serif; text-align: center; color: #8f234d;
+      background: linear-gradient(135deg, #ff91ad, #ffd0dc 55%, #fff0f4);
+    }
+    .card {
+      width: min(100%, 470px); margin: auto; padding: 26px 20px;
+      background: rgba(255,255,255,.94); border-radius: 26px;
+      box-shadow: 0 12px 38px rgba(160, 35, 82, .18);
+      position: relative; z-index: 1;
+    }
+    h1 { color: #e93672; margin: 8px 0; }
+    h2 { color: #bd3265; }
+    p { line-height: 1.7; }
+    .big-rose { font-size: 54px; }
+    .panel {
+      background: #fff0f5; border-radius: 18px;
+      padding: 17px; margin-top: 18px;
+    }
+    button {
+      border: 0; border-radius: 999px; padding: 13px 22px;
+      margin: 7px; font-size: 16px; cursor: pointer;
+    }
+    #yes { background: #ed3978; color: white; }
+    #no { background: #f1e9ed; color: #70475a; }
+    #answer { display: none; animation: pop .45s ease; }
+    .chords { display: flex; justify-content: center; gap: 9px; flex-wrap: wrap; }
+    .chord { background: #ed3978; color: white; border-radius: 12px; padding: 12px 16px; font-weight: bold; }
+    .lyrics { white-space: pre-line; line-height: 1.9; }
+    input {
+      width: 100%; padding: 12px; border: 1px solid #f0a6bd;
+      border-radius: 12px; font-size: 15px; margin: 8px 0;
+    }
+    #qrcode { display: flex; justify-content: center; margin: 16px auto; }
+    #qrcode img, #qrcode canvas { max-width: 100%; height: auto; }
+    a { color: #c52d67; font-weight: bold; }
+    .small { font-size: 12px; color: #87566b; }
+    .heart {
+      position: fixed; bottom: -30px; z-index: 0; pointer-events: none;
+      animation: floatUp 6s linear forwards;
+    }
+    @keyframes floatUp {
+      to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+    }
+    @keyframes pop {
+      from { opacity: 0; transform: scale(.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="big-rose">🌹💗🌹</div>
+    <p>Someone has a little message for you...</p>
+    <h1>Dear ស្រីកែវ (Sreykav) ❤️</h1>
+    <p>
+      I wanted to tell you something honestly.
+      Your smile makes ordinary days feel special,
+      and I would love the chance to get to know you even better.
+    </p>
+
+    <h2>Would you like to give us a chance? 🥺</h2>
+    <button id="yes" onclick="showAnswer()">YES ❤️</button>
+    <button id="no" onclick="moveNo()">Maybe later 🙈</button>
+
+    <section id="answer" class="panel" aria-live="polite">
+      <h1>Thank you for hearing me! 🥹</h1>
+      <p>Whatever your answer, I respect you. You deserve kindness and happiness. 💐</p>
+    </section>
+
+    <section class="panel">
+      <h2>🎵 Our special song</h2>
+      <p>សាកស្រឡាញ់គ្នា — STEP & Suzana</p>
+      <p><a href="https://www.youtube.com/results?search_query=STEP+Suzana+សាកស្រឡាញ់គ្នា" target="_blank" rel="noopener">Find the song on YouTube ↗</a></p>
+      <p class="small">This link opens YouTube search; it does not include or download an MP4.</p>
+    </section>
+
+    <section class="panel">
+      <h2>🎸 A little guitar accompaniment</h2>
+      <p class="small">Original romantic chord idea — not verified as the song's official chords.</p>
+      <div class="chords">
+        <span class="chord">C</span><span class="chord">G</span>
+        <span class="chord">Am</span><span class="chord">F</span>
+      </div>
+      <p><strong>Progression:</strong> C – G – Am – F</p>
+      <p><strong>Strumming:</strong> ↓ ↓ ↑ ↑ ↓ ↑</p>
+    </section>
+
+    <section class="panel">
+      <h2>💌 A few words just for you</h2>
+      <div class="lyrics">ស្រីកែវ អូនដឹងទេ
+មានមនុស្សម្នាក់គិតដល់អូនរាល់ថ្ងៃ
+ស្នាមញញឹមរបស់អូន
+ធ្វើឱ្យបេះដូងបងរំភើប
+
+Oh Sreykav, you are my sunshine
+You make my world so bright
+បងចង់មានអូនក្បែរ
+Can I hold your hand tonight?
+
+បើអូនព្រមផ្តល់ឱកាស
+បងនឹងថែរក្សាដោយស្មោះ
+មិនសន្យាថាល្អឥតខ្ចោះ
+តែបងនឹងគោរពអារម្មណ៍អូនជានិច្ច ❤️</div>
+      <p class="small">Original lyrics written for this page, not lyrics from the recorded song.</p>
+    </section>
+
+    <section class="panel">
+      <h2>📱 Make a QR code for this page</h2>
+      <p>After publishing this website, paste its public URL here:</p>
+      <input id="siteURL" type="url" placeholder="https://yourname.github.io/sreykav-confession/">
+      <button id="makeQR" onclick="makeQR()">Generate QR code</button>
+      <div id="qrcode"></div>
+      <button onclick="downloadQR()">Download QR PNG</button>
+      <p class="small">The QR code works only after the website is published at a public URL.</p>
+    </section>
+
+    <p>Made with care, just for Sreykav. ❤️</p>
+  </main>
+
+  <script>
+    function showAnswer() {
+      document.getElementById("answer").style.display = "block";
+    }
+
+    function moveNo() {
+      const button = document.getElementById("no");
+      const maxX = Math.max(10, window.innerWidth - button.offsetWidth - 10);
+      const maxY = Math.max(10, window.innerHeight - button.offsetHeight - 10);
+      button.style.position = "fixed";
+      button.style.left = Math.random() * maxX + "px";
+      button.style.top = Math.random() * maxY + "px";
+    }
+
+    function makeQR() {
+      const url = document.getElementById("siteURL").value.trim();
+      const output = document.getElementById("qrcode");
+      if (!/^https?:\\/\\//i.test(url)) {
+        alert("Paste your published website URL starting with https://");
+        return;
+      }
+      output.innerHTML = "";
+      new QRCode(output, {
+        text: url, width: 200, height: 200,
+        colorDark: "#a51c50", colorLight: "#ffffff",
+        correctLevel: QRCode.CorrectLevel.H
+      });
+    }
+
+    function downloadQR() {
+      const canvas = document.querySelector("#qrcode canvas");
+      const img = document.querySelector("#qrcode img");
+      const source = canvas ? canvas.toDataURL("image/png") : (img ? img.src : null);
+      if (!source) {
+        alert("Generate the QR code first.");
+        return;
+      }
+      const link = document.createElement("a");
+      link.href = source;
+      link.download = "Sreykav-Confession-QR.png";
+      link.click();
+    }
+
+    setInterval(() => {
+      const heart = document.createElement("span");
+      heart.className = "heart";
+      heart.textContent = ["❤️", "💗", "💕", "🌸"][Math.floor(Math.random() * 4)];
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.fontSize = (15 + Math.random() * 20) + "px";
+      document.body.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }, 650);
+  </script>
+</body>
+</html>
